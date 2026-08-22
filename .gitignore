@@ -1,0 +1,6 @@
+target/
+test-output/
+src/main/resources/config.properties
+.idea/
+.vscode/
+*.log

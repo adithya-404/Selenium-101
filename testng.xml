@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Selenium 101 Certification Parallel Suite" parallel="tests" thread-count="2">
+
+    <listeners>
+        <listener class-name="utils.TestListener" />
+    </listeners>
+
+    <!-- Environment 1: Windows 11 + Chrome -->
+    <test name="Chrome Test Suite - Windows 11">
+        <parameter name="browser" value="chrome" />
+        <parameter name="platform" value="Windows 11" />
+        <classes>
+            <class name="tests.SimpleFormTest" />
+            <class name="tests.DragDropSlidersTest" />
+            <class name="tests.InputFormSubmitTest" />
+        </classes>
+    </test>
+
+    <!-- Environment 2: macOS Sonoma + Safari -->
+    <test name="Safari Test Suite - macOS Sonoma">
+        <parameter name="browser" value="safari" />
+        <parameter name="platform" value="macOS Sonoma" />
+        <classes>
+            <class name="tests.SimpleFormTest" />
+            <class name="tests.DragDropSlidersTest" />
+            <class name="tests.InputFormSubmitTest" />
+        </classes>
+    </test>
+
+</suite>
